@@ -71,15 +71,6 @@ tail -f logs/moderation.jsonl
 
 ## Manual Installation (without Docker)
 
-1. Install dependencies (choose one of the following options).
-
-   ```bash
-   # Option 1: install everything at once using npm workspaces (recommended)
-   # 🇪🇸 Ejecuta esto en la raíz del repositorio para instalar todas las dependencias
-   npm install
-
-   # Option 2: install service-by-service (útil si quieres aislar entornos)
-   # 🇪🇸 Instala dependencias del bot y del servicio de IA manualmente
    cd bot-service && npm install && cd ..
    cd ai-service && npm install && cd ..
    cd admin-panel/backend && npm install && cd ../..
