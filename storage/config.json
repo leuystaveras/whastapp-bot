@@ -1,0 +1,25 @@
+{
+  "autoKickForSpam": true,
+  "autoKickForHarassment": false,
+  "harassmentThreshold": 0.7,
+  "spamThreshold": 0.8,
+  "inviteLinkBlocking": true,
+  "messageDeleteOnly": false,
+  "groupRules": "1. Be respectful. 2. No spam. 3. No hate speech.",
+  "regexRules": [
+    {
+      "pattern": "(?i)free\s+crypto",
+      "description": "Blocks crypto spam offers",
+      "enabled": true
+    }
+  ],
+  "whitelist": [
+    "+1234567890"
+  ],
+  "admins": [
+    {
+      "phone": "+1234567890",
+      "role": "superadmin"
+    }
+  ]
+}

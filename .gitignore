@@ -1,0 +1,11 @@
+node_modules
+.env
+*.log
+logs/*.log
+logs/*.jsonl
+storage/ai/*.json
+storage/session
+bot-service/node_modules
+ai-service/node_modules
+admin-panel/backend/node_modules
+admin-panel/frontend/node_modules

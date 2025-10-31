@@ -1,0 +1,44 @@
+version: '3.9'
+services:
+  ai-service:
+    build: ./ai-service
+    image: whatsapp-ai-service
+    env_file:
+      - ./ai-service/.env.example
+    volumes:
+      - ./storage:/app/storage
+    ports:
+      - "4000:4000"
+  bot-service:
+    build: ./bot-service
+    image: whatsapp-bot-service
+    env_file:
+      - ./bot-service/.env.example
+    depends_on:
+      - ai-service
+    volumes:
+      - ./storage:/app/storage
+      - ./logs:/app/logs
+    ports:
+      - "3001:3001"
+  admin-backend:
+    build: ./admin-panel/backend
+    image: whatsapp-admin-backend
+    env_file:
+      - ./admin-panel/backend/.env.example
+    depends_on:
+      - bot-service
+      - ai-service
+    volumes:
+      - ./storage:/app/storage
+    ports:
+      - "5000:5000"
+  admin-frontend:
+    build: ./admin-panel/frontend
+    image: whatsapp-admin-frontend
+    environment:
+      - VITE_ADMIN_API_URL=http://admin-backend:5000
+    depends_on:
+      - admin-backend
+    ports:
+      - "5173:5173"
