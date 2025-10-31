@@ -71,10 +71,6 @@ tail -f logs/moderation.jsonl
 
 ## Manual Installation (without Docker)
 
-1. Install dependencies for each Node.js service.
-
-   ```bash
-   # 🇪🇸 Instala dependencias del bot y del servicio de IA
    cd bot-service && npm install && cd ..
    cd ai-service && npm install && cd ..
    cd admin-panel/backend && npm install && cd ../..

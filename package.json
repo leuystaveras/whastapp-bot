@@ -1,0 +1,16 @@
+{
+  "name": "whatsapp-moderation-platform",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Monorepo for WhatsApp moderation bot, AI service, and admin panel.",
+  "workspaces": [
+    "bot-service",
+    "ai-service",
+    "admin-panel/backend",
+    "admin-panel/frontend"
+  ],
+  "scripts": {
+    "install:all": "npm install",
+    "lint": "echo 'Add service-level lint scripts'"
+  }
+}
