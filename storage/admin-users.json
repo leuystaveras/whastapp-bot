@@ -1,0 +1,8 @@
+[
+  {
+    "id": "1",
+    "email": "admin@example.com",
+    "role": "superadmin",
+    "passwordHash": "$2a$10$Owh28ykVfoCENKz7dxyz.eu0x2UY8ailqXFz3vGN9VOGBev5nYeD6"
+  }
+]
